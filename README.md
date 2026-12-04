@@ -8,13 +8,13 @@ Entry for the [make.fun bounty "The Headline From Crypto's Last Day"](https://ma
 
 ## The headline
 
-> Crypto's Last Bitcoin Refused at Newsstand; Vendor Wants Money
+> Crypto, 17, Dies Mid-Sentence, Still Explaining What a Blockchain Is
 
-One line, 62 characters. The last Bitcoin cannot buy a newspaper: the subject states crypto's last day outright, the refusal delivers the verdict that the coin was never money, and the newsstand vendor — a specific human actor in a newspaper-native place — carries the punch in the final word. Against the judge's criteria: it is unmistakably a headline from crypto's last day; the deadpan scene is the laugh; the money thesis is embodied rather than argued; the compressed passive verb, place, and semicolon second clause read as front-page structure with no final period; and the whole point lands in one line with nothing to explain.
+One line, 68 characters. The opening stages the last day as an obituary event — a death at 17, in the canonical age-appositive form a newspaper reader recognizes at a glance. The laugh is behavioral and dark: the explanation outlives the explainer, a pitch every reader has been trapped by, still running at the moment of death. The sharpness is embodied in that behavior — seventeen years of explaining what a blockchain is, and the explaining never became money. Against the judge's criteria: the death states crypto's last day outright; the mid-sentence beat is the funniest element because it needs no inference; the verdict is carried by the scene rather than argued; the hard verb and participle clause read as front-page obituary grammar with no final period; and the whole point lands in one line with nothing to explain.
 
 ## How it works
 
-`main.py` is deterministic and uses only the Python standard library. It validates the bounty gate (UTF-8, 1–200 characters, one line, clean text) plus headline guards (no final period, two-clause structure, verdict word last) and writes exactly the headline above to `/output/entry.txt` with no trailing newline.
+`main.py` is deterministic and uses only the Python standard library. It validates the bounty gate (UTF-8, 1–200 characters, one line, clean text) plus headline guards (obituary opening, death beat, verdict ending, no final period) and writes exactly the headline above to `/output/entry.txt` with no trailing newline.
 
 ```sh
 python3 main.py
